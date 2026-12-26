@@ -1,0 +1,5 @@
+reeot-release	1
+content	1	1	1
+file	reeot-fx/fonts.pkz	fonts.pkz	3047424	4a9b00c34ed2423b79119bcc1361a4748da5cade127b7dfd1f3698265334c99c
+file	reeot-fx/icons.pkz	icons.pkz	655360	99d4b612fd03c692a2bb7087652bff0d3ad0037253619ba8e5b48403353b239f
+file	reeot-fx/suits.pkz	suits.pkz	44892160	f35d9a85bd8bf24552dad56ef6618ab695bf31b6b35c779e8e8fd054a9ac8a0b
