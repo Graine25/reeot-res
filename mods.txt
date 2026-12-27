@@ -1,0 +1,3 @@
+reeot-mods	1
+mod	reeot_webhang	https://github.com/Graine25/reeot-webhang/releases/latest/download
+mod	reeot_cheats	https://github.com/Graine25/reeot-cheats/releases/latest/download
