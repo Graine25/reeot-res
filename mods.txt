@@ -2,3 +2,4 @@ reeot-mods	1
 mod	reeot_webhang	https://github.com/Graine25/reeot-webhang/releases/latest/download
 mod	reeot_cheats	https://github.com/Graine25/reeot-cheats/releases/latest/download
 mod	reeot_camera	https://github.com/Graine25/reeot-camera/releases/latest/download
+mod	reeot_beyond	https://github.com/Graine25/reeot-beyond/releases/latest/download
