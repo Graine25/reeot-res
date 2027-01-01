@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity type="win32" name="rexglue" version="1.0.0.0"/>
+  <file name="reeot_GameLogic.dll"/>
+  <file name="rexapprd.dll"/>
+  <file name="rexapu-sdl3rd.dll"/>
+  <file name="rexapurd.dll"/>
+  <file name="rexbaserd.dll"/>
+  <file name="rexfilesystemrd.dll"/>
+  <file name="rexgpurd.dll"/>
+  <file name="rexhid-sdl3rd.dll"/>
+  <file name="rexhid-xinputrd.dll"/>
+  <file name="rexhidrd.dll"/>
+  <file name="rexkernelrd.dll"/>
+  <file name="rexppcrd.dll"/>
+  <file name="rexui-sdl3rd.dll"/>
+  <file name="rexuird.dll"/>
+  <file name="rexxamrd.dll"/>
+  <file name="rexxbdmrd.dll"/>
+  <file name="SDL3rd.dll"/>
+  <file name="TracyClientrd.dll"/>
+</assembly>
