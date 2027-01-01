@@ -1,0 +1,7 @@
+# NAME<TAB>text: the German texts of the achievement notice.
+REEOT_ACH_SECRET_NAME	Unbekannt
+REEOT_ACH_SECRET_DESC	Dieser bleibt verborgen, bis du ihn hast.
+REEOT_ACH_TOAST_TITLE	ERFOLG FREIGESCHALTET
+REEOT_ACH_UNLOCKED	Freigeschaltet
+REEOT_ACH_LOCKED	Gesperrt
+REEOT_ACH_MONTHS	Jan. Feb. März Apr. Mai Juni Juli Aug. Sep. Okt. Nov. Dez.

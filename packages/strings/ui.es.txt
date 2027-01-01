@@ -1,0 +1,24 @@
+# NAME<TAB>text: the Spanish texts of the start screen and the pause menu.
+REEOT_EXIT_GAME	Salir del juego
+REEOT_EXIT_TITLE	¿Salir del juego?
+REEOT_EXIT_BODY	¿Volver al escritorio?
+REEOT_EXIT_TO_MENU	Salir al menú
+REEOT_EXIT_TICKER	Volver al escritorio.
+REEOT_LEAVE_TITLE	¿Salir del juego?
+REEOT_LEAVE_BODY	Volverás al escritorio.
+REEOT_YES	Sí
+REEOT_NO	No
+REEOT_PROMPT_EXIT_GAME	Salir del juego \MENUBACK\
+REEOT_SD_CODE_ACCEPTED	¡Has desbloqueado los trajes de Shattered Dimensions! Los encontrarás en la galería de extras.
+REEOT_ACHIEVEMENTS	LOGROS
+REEOT_GROUP_STORY	HISTORIA
+REEOT_GROUP_COMBAT	COMBATE
+REEOT_GROUP_COLLECTION	COLECCIÓN
+REEOT_SUITS_2099	TRAJES DE 2099
+REEOT_SUITS_AMAZING	TRAJES DE AMAZING
+REEOT_SUIT_STATE	Estado del traje:
+REEOT_SUIT_STATE_STORY	Dinámico (historia)
+REEOT_SUIT_STATE_0	Intacto
+REEOT_SUIT_STATE_1	Dañado
+REEOT_SUIT_STATE_2	Rasgado
+REEOT_SUIT_STATE_3	Destrozado

@@ -1,0 +1,186 @@
+# The sheet with the buttons and keys of icons.manifest. PKZLib's tools/pkztool_buttons.h explains the entries.
+sheet 1024 3
+ink 0.04 0.72 0.90
+
+# The buttons in the font of the game, with their sizes there.
+slot 00 36 35  # A
+slot 01 35 35  # B
+slot 02 35 34  # Y
+slot 03 35 35  # X
+slot 04 43 44  # RT
+slot 05 45 45  # LT
+slot 06 46 42  # right stick
+slot 07 46 43  # left stick
+slot 08 43 29  # Back
+slot 09 43 29  # Start
+slot 0A 49 35  # RB
+slot 0B 53 36  # LB
+slot 0C 45 45  # D-pad
+slot 0D 66 60  # right stick, big
+slot 0E 66 60  # left stick, big
+slot 10 44 46  # right stick pressed
+slot 11 44 46  # left stick pressed
+slot 12 30 29  # A, B, Y and X that are off
+slot 13 29 29
+slot 14 29 29
+slot 15 29 29
+slot 16 58 41  # right stick right, up and down
+slot 17 45 54
+slot 18 44 53
+slot 19 63 44  # left stick left, up and down
+slot 1A 50 58
+slot 1B 44 52
+slot 1C 62 44  # right stick left
+slot 1D 62 45  # left stick right
+slot 1E 45 45  # D-pad up, left, down and right
+slot 1F 46 46
+slot 20 47 47
+slot 21 46 46
+
+set switch
+cell 00 switch/A
+cell 01 switch/B
+cell 02 switch/Y
+cell 03 switch/X
+cell 04 switch/ZR
+cell 05 switch/ZL
+cell 06 switch/RStick
+cell 07 switch/LStick
+cell 08 switch/Minus
+cell 09 switch/Plus
+cell 0A switch/R
+cell 0B switch/L
+cell 0C switch/DPad
+cell 0D switch/RStick
+cell 0E switch/LStick
+cell 10 switch/RStickPress
+cell 11 switch/LStickPress
+cell 16 switch/RStickRight
+cell 17 switch/RStickUp
+cell 18 switch/RStickDown
+cell 19 switch/LStickLeft
+cell 1A switch/LStickUp
+cell 1B switch/LStickDown
+cell 1C switch/RStickLeft
+cell 1D switch/LStickRight
+cell 1E switch/DPadUp
+cell 1F switch/DPadLeft
+cell 20 switch/DPadDown
+cell 21 switch/DPadRight
+
+set playstation
+cell 00 playstation/Cross
+cell 01 playstation/Circle
+cell 02 playstation/Triangle
+cell 03 playstation/Square
+cell 04 playstation/R2
+cell 05 playstation/L2
+cell 08 playstation/Share as=04
+cell 09 playstation/Options as=04
+cell 0A playstation/R1
+cell 0B playstation/L1
+cell 0C playstation/DPad
+cell 12 playstation/CrossInv
+cell 13 playstation/CircleInv
+cell 14 playstation/TriangleInv
+cell 15 playstation/SquareInv
+cell 1E playstation/DPadUp
+cell 1F playstation/DPadLeft
+cell 20 playstation/DPadDown
+cell 21 playstation/DPadRight
+
+set steam
+cell 00 steam/A
+cell 01 steam/B
+cell 02 steam/Y
+cell 03 steam/X
+cell 04 steam/R2
+cell 05 steam/L2
+cell 08 steam/Select
+cell 09 steam/Start
+cell 0A steam/R1
+cell 0B steam/L1
+cell 0C steam/DPad
+cell 1E steam/DPadUp
+cell 1F steam/DPadLeft
+cell 20 steam/DPadDown
+cell 21 steam/DPadRight
+
+caps
+cap A keyboard/A
+cap B keyboard/B
+cap C keyboard/C
+cap D keyboard/D
+cap E keyboard/E
+cap F keyboard/F
+cap G keyboard/G
+cap H keyboard/H
+cap I keyboard/I
+cap J keyboard/J
+cap K keyboard/K
+cap L keyboard/L
+cap M keyboard/M
+cap N keyboard/N
+cap O keyboard/O
+cap P keyboard/P
+cap Q keyboard/Q
+cap R keyboard/R
+cap S keyboard/S
+cap T keyboard/T
+cap U keyboard/U
+cap V keyboard/V
+cap W keyboard/W
+cap X keyboard/X
+cap Y keyboard/Y
+cap Z keyboard/Z
+cap 0 keyboard/0
+cap 1 keyboard/1
+cap 2 keyboard/2
+cap 3 keyboard/3
+cap 4 keyboard/4
+cap 5 keyboard/5
+cap 6 keyboard/6
+cap 7 keyboard/7
+cap 8 keyboard/8
+cap 9 keyboard/9
+cap F1 keyboard/F1
+cap F2 keyboard/F2
+cap F3 keyboard/F3
+cap F4 keyboard/F4
+cap F5 keyboard/F5
+cap F6 keyboard/F6
+cap F7 keyboard/F7
+cap F8 keyboard/F8
+cap F9 keyboard/F9
+cap Up keyboard/Up
+cap Down keyboard/Down
+cap Left keyboard/Left
+cap Right keyboard/Right
+cap Escape keyboard/Escape
+cap Return keyboard/Return
+cap Space keyboard/Space
+cap Tab keyboard/Tab
+cap Shift keyboard/Shift
+cap LShift keyboard/Shift
+cap Control keyboard/Control
+cap LCtrl keyboard/Control
+cap Alt keyboard/Alt
+cap LAlt keyboard/Alt
+cap Delete keyboard/Delete
+cap Numpad0 keyboard/Numpad0
+cap Numpad1 keyboard/Numpad1
+cap Numpad2 keyboard/Numpad2
+cap Numpad3 keyboard/Numpad3
+cap Numpad4 keyboard/Numpad4
+cap Numpad5 keyboard/Numpad5
+cap Numpad6 keyboard/Numpad6
+cap Numpad7 keyboard/Numpad7
+cap Numpad8 keyboard/Numpad8
+cap Numpad9 keyboard/Numpad9
+cap LMB keyboard/LMB
+cap RMB keyboard/RMB
+cap MMB keyboard/MMB
+cap Mouse4 keyboard/MouseBack
+cap Mouse5 keyboard/MouseForward
+cluster WASD keyboard/W keyboard/A keyboard/S keyboard/D
+cap MOUSE keyboard/Mouse

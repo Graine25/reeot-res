@@ -1,0 +1,24 @@
+# NAME<TAB>text: the French texts of the start screen and the pause menu.
+REEOT_EXIT_GAME	Quitter le jeu
+REEOT_EXIT_TITLE	Quitter le jeu ?
+REEOT_EXIT_BODY	Retourner au bureau ?
+REEOT_EXIT_TO_MENU	Quitter vers le menu
+REEOT_EXIT_TICKER	Retourner au bureau.
+REEOT_LEAVE_TITLE	Quitter le jeu ?
+REEOT_LEAVE_BODY	Vous allez revenir au bureau.
+REEOT_YES	Oui
+REEOT_NO	Non
+REEOT_PROMPT_EXIT_GAME	Quitter le jeu \MENUBACK\
+REEOT_SD_CODE_ACCEPTED	Vous avez débloqué les costumes de Shattered Dimensions ! Ils vous attendent dans la galerie bonus.
+REEOT_ACHIEVEMENTS	SUCCÈS
+REEOT_GROUP_STORY	HISTOIRE
+REEOT_GROUP_COMBAT	COMBAT
+REEOT_GROUP_COLLECTION	COLLECTION
+REEOT_SUITS_2099	COSTUMES DE 2099
+REEOT_SUITS_AMAZING	COSTUMES D'AMAZING
+REEOT_SUIT_STATE	État du costume :
+REEOT_SUIT_STATE_STORY	Dynamique (histoire)
+REEOT_SUIT_STATE_0	Intact
+REEOT_SUIT_STATE_1	Abîmé
+REEOT_SUIT_STATE_2	Déchiré
+REEOT_SUIT_STATE_3	En lambeaux

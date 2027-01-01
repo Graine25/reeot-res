@@ -1,0 +1,57 @@
+# The achievements page and the notice. rexglue writes achievements.toml and the icons from Default.xex.
+package 0x7EC ReeotAchievements
+languages 1 2 5 3 4
+strings strings/achievements.txt ReeotAchievements lang=0x1 achievements=achievements.toml prefix=REEOT_ACH_
+strings strings/achievements.fr.txt ReeotAchievements lang=0x2 base=strings/achievements.txt achievements=achievements.toml prefix=REEOT_ACH_
+strings strings/achievements.es.txt ReeotAchievements lang=0x4 base=strings/achievements.txt achievements=achievements.toml prefix=REEOT_ACH_
+strings strings/achievements.it.txt ReeotAchievements lang=0x8 base=strings/achievements.txt achievements=achievements.toml prefix=REEOT_ACH_
+strings strings/achievements.de.txt ReeotAchievements lang=0x10 base=strings/achievements.txt achievements=achievements.toml prefix=REEOT_ACH_
+texture Reeot_Ach_Icons atlas 8 48 icons cell=128 last=secret_plate.png dxt5 mips=4
+texture Reeot_Ach_Marks_Tex png achievement_marks.png dxt5 mips=5
+texture Reeot_Ach_Panel_Tex from Main.pak Menu_PopUpBoxLarge_WebOfSkills[Hi]
+texture Reeot_Ach_Row_Tex from WebOfSkills.pkz Menu_Upgrades_Slot_Selected_DA[Hi]
+texture Reeot_Ach_Amazing_Tex from WebOfSkills.pkz Menu_WOSSpideyAmazing_DA[Hi]
+texture Reeot_Ach_2099_Tex from WebOfSkills.pkz Menu_WOSSpidey2099_DA[Hi]
+texture Reeot_Ach_Toast_Tex dds ../achievements/Reeot_Ach_Toast.dds nomips
+textstyle Reeot_Ach_Style_Label from WebOfSkills.pkz HUDUpgrade_ListLabel
+textstyle Reeot_Ach_Style_Title from WebOfSkills.pkz HUDUpgrade_DescriptionTitle
+textstyle Reeot_Ach_Style_Text from WebOfSkills.pkz HUDUpgrade_Description
+textstyle Reeot_Ach_Style_Score from WebOfSkills.pkz HUDUpgrade_Golden
+window Reeot_Ach_TextureHolder0 type=1 prio=1 flags=0x1 rect=-1,-1,0.001,0.001 texture=Reeot_Ach_Icons
+window Reeot_Ach_TextureHolder1 type=1 prio=1 flags=0x1 rect=-1,-1,0.001,0.001 texture=Reeot_Ach_Toast_Tex
+window Reeot_Ach_TextureHolder2 type=1 prio=1 flags=0x1 rect=-1,-1,0.001,0.001 texture=Reeot_Ach_Row_Tex
+window Reeot_Ach_TextureHolder3 type=1 prio=1 flags=0x1 rect=-1,-1,0.001,0.001 texture=Reeot_Ach_Panel_Tex
+window Reeot_Ach_TextureHolder4 type=1 prio=1 flags=0x1 rect=-1,-1,0.001,0.001 texture=Reeot_Ach_Marks_Tex
+window Reeot_Ach_TextureHolder5 type=1 prio=1 flags=0x1 rect=-1,-1,0.001,0.001 texture=Reeot_Ach_Amazing_Tex
+window Reeot_Ach_TextureHolder6 type=1 prio=1 flags=0x1 rect=-1,-1,0.001,0.001 texture=Reeot_Ach_2099_Tex
+window Reeot_Ach_Page type=0 prio=1900 rect=0,0,1,1 wide=0,0,1,1
+window Reeot_Ach_Head type=0 parent=Reeot_Ach_Page prio=1 flags=0x21 rect=0.0720,0.1950,0.3560,0.0660
+window Reeot_Ach_Count type=4 parent=Reeot_Ach_Page prio=3 flags=0x201 rect=0.0820,0.1960,0.1600,0.0520 style=Reeot_Ach_Style_Title textflags=0x30000 align=0,1
+window Reeot_Ach_Points type=4 parent=Reeot_Ach_Page prio=3 flags=0x201 rect=0.2580,0.1960,0.1600,0.0520 style=Reeot_Ach_Style_Title textflags=0x30000 align=2,1
+window Reeot_Ach_Track type=0 parent=Reeot_Ach_Page prio=2 flags=0x21 rect=0.0720,0.2540,0.3560,0.0070
+window Reeot_Ach_Fill type=0 parent=Reeot_Ach_Page prio=3 flags=0x21 rect=0.0720,0.2540,0.3560,0.0070
+windowgrid Reeot_Ach_Row 1 7 type=0 parent=Reeot_Ach_Page prio=3 flags=0x0 rect=0,0,1,1 step=0,0
+windowgrid Reeot_Ach_RowBack 1 7 type=0 parent=Reeot_Ach_Page prio=1 flags=0x21 rect=0.0720,0.2700,0.3560,0.0755 step=0,0.0825
+window Reeot_Ach_Plate type=1 parent=Reeot_Ach_Page prio=2 flags=0x1 rect=0.0720,0.2700,0.3560,0.0755 texture=Reeot_Ach_Row_Tex
+windowgrid Reeot_Ach_Icon 1 7 type=1 parent=Reeot_Ach_Page prio=5 flags=0x1 rect=0.0760,0.2760,0.0357,0.0635 step=0,0.0825 texture=Reeot_Ach_Icons
+windowgrid Reeot_Ach_Label 1 7 type=4 parent=Reeot_Ach_Page prio=5 flags=0x201 rect=0.1190,0.2700,0.2180,0.0755 step=0,0.0825 style=Reeot_Ach_Style_Label textflags=0x30000 align=0,1
+windowgrid Reeot_Ach_Worth 1 7 type=4 parent=Reeot_Ach_Page prio=5 flags=0x201 rect=0.3420,0.2700,0.0520,0.0755 step=0,0.0825 style=Reeot_Ach_Style_Label textflags=0x30000 align=2,1
+windowgrid Reeot_Ach_Mark 1 7 type=1 parent=Reeot_Ach_Page prio=5 flags=0x1 rect=0.4025,0.2920,0.0177,0.0315 step=0,0.0825 texture=Reeot_Ach_Marks_Tex
+window Reeot_Ach_Slider type=0 parent=Reeot_Ach_Page prio=1 flags=0x21 rect=0.4330,0.2700,0.0040,0.5705
+window Reeot_Ach_Knob type=0 parent=Reeot_Ach_Page prio=2 flags=0x21 rect=0.4330,0.2700,0.0040,0.5705
+window Reeot_Ach_Panel type=1 parent=Reeot_Ach_Page prio=1 flags=0x1 rect=0.4490,0.1950,0.2920,0.6455 texture=Reeot_Ach_Panel_Tex
+window Reeot_Ach_Name type=4 parent=Reeot_Ach_Panel prio=2 flags=0x201 rect=0.0400,0.0050,0.9200,0.0800 style=Reeot_Ach_Style_Title textflags=0x30000 align=1,1
+window Reeot_Ach_Body type=0 parent=Reeot_Ach_Panel prio=2 flags=0x1 rect=0,0,1,1
+window Reeot_Ach_Large type=1 parent=Reeot_Ach_Panel prio=3 flags=0x1 rect=0.3100,0.1200,0.3800,0.3057 texture=Reeot_Ach_Icons
+window Reeot_Ach_Status type=4 parent=Reeot_Ach_Body prio=2 flags=0x201 rect=0.0600,0.4450,0.8800,0.0700 style=Reeot_Ach_Style_Text textflags=0x30000 align=1,1
+window Reeot_Ach_Line type=0 parent=Reeot_Ach_Body prio=2 flags=0x21 rect=0.1000,0.5300,0.8000,0.0030
+window Reeot_Ach_Desc type=4 parent=Reeot_Ach_Body prio=2 flags=0x201 rect=0.0700,0.5550,0.8600,0.2800 style=Reeot_Ach_Style_Label textflags=0x70000 align=1,0
+window Reeot_Ach_Score type=4 parent=Reeot_Ach_Body prio=2 flags=0x201 rect=0.0600,0.8500,0.8800,0.1000 style=Reeot_Ach_Style_Score textflags=0x30000 align=1,1
+window Reeot_Ach_PortraitAmazing type=1 parent=Reeot_Ach_Page prio=1 flags=0x1 rect=0.7510,0.1950,0.1710,0.6560 texture=Reeot_Ach_Amazing_Tex
+window Reeot_Ach_Portrait2099 type=1 parent=Reeot_Ach_Page prio=2 rect=0.7510,0.1950,0.1710,0.6560 texture=Reeot_Ach_2099_Tex
+window Reeot_Ach_Toast type=0 prio=2100 rect=0.6406,0.360,0.2944,0.090
+window Reeot_Ach_ToastBg type=1 parent=Reeot_Ach_Toast prio=1 flags=0x1 rect=0,0,1,1 texture=Reeot_Ach_Toast_Tex
+window Reeot_Ach_ToastIcon type=1 parent=Reeot_Ach_Toast prio=2 flags=0x1 rect=0.045,0.200,0.103,0.600 texture=Reeot_Ach_Icons
+window Reeot_Ach_ToastTitle type=4 parent=Reeot_Ach_Toast prio=3 flags=0x201 rect=0.185,0.055,0.780,0.400 style=Reeot_Ach_Style_Title textflags=0x30000 string=REEOT_ACH_TOAST_TITLE align=0,1
+window Reeot_Ach_ToastName type=4 parent=Reeot_Ach_Toast prio=3 flags=0x201 rect=0.185,0.470,0.780,0.460 style=Reeot_Ach_Style_Title textflags=0x30000 align=0,1
+compress true

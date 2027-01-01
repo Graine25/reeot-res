@@ -1,0 +1,23 @@
+package 0x7EE ReeotUI
+languages 1 2 5 3 4
+strings strings/ui.txt ReeotUI lang=0x1
+strings strings/ui.fr.txt ReeotUI lang=0x2 base=strings/ui.txt
+strings strings/ui.es.txt ReeotUI lang=0x4 base=strings/ui.txt
+strings strings/ui.it.txt ReeotUI lang=0x8 base=strings/ui.txt
+strings strings/ui.de.txt ReeotUI lang=0x10 base=strings/ui.txt
+compress true
+textstyle Reeot_Style_Body from Main.pak TCRWindow_Body
+textstyle Reeot_Style_Choice from Main.pak TCRWindow_Choice
+window Reeot_LeaveWindow type=0 prio=1 rect=0,0,1,1 wide=0,0,1,1
+window Reeot_LeaveText type=4 parent=Reeot_LeaveWindow prio=1 flags=0x1 rect=0.027,0.062,0.948,0.723 style=Reeot_Style_Body string=REEOT_LEAVE_BODY
+window Reeot_LeaveYes type=4 parent=Reeot_LeaveWindow prio=1 flags=0x1 rect=0.040,0.810,0.400,0.150 style=Reeot_Style_Choice string=REEOT_YES textflags=0x30000 align=2,3
+window Reeot_LeaveNo type=4 parent=Reeot_LeaveWindow prio=1 flags=0x1 rect=0.560,0.810,0.400,0.150 style=Reeot_Style_Choice string=REEOT_NO textflags=0x30000 align=0,3
+window Reeot_AskWindow type=0 prio=1 rect=0,0,1,1 wide=0,0,1,1
+window Reeot_AskText type=4 parent=Reeot_AskWindow prio=1 flags=0x1 rect=0.027,0.062,0.948,0.723 style=Reeot_Style_Body
+window Reeot_AskYes type=4 parent=Reeot_AskWindow prio=1 flags=0x1 rect=0.040,0.810,0.400,0.150 style=Reeot_Style_Choice string=REEOT_YES textflags=0x30000 align=2,3
+window Reeot_AskNo type=4 parent=Reeot_AskWindow prio=1 flags=0x1 rect=0.560,0.810,0.400,0.150 style=Reeot_Style_Choice string=REEOT_NO textflags=0x30000 align=0,3
+window Reeot_TitleExit type=4 prio=10 flags=0x300 rect=0.266,0.895,0.468,0.060 wide=0.266,0.895,0.468,0.060 style=Reeot_Style_Choice textflags=0x30000 align=1,1
+window Reeot_Curtain type=0 prio=2000 flags=0x20 rect=-0.05,-0.05,1.1,1.1 wide=-0.05,-0.05,1.1,1.1
+window Reeot_SuitState type=4 prio=10 flags=0x300 rect=0.135,0.773,0.340,0.050 wide=0.135,0.773,0.340,0.050 style=Reeot_Style_Body textflags=0x30000 align=0,1
+window Reeot_UpdateNotice type=0 prio=2100 rect=0,0,1,1 wide=0,0,1,1
+window Reeot_UpdateText type=4 parent=Reeot_UpdateNotice prio=1 flags=0x1 rect=0.050,0.890,0.900,0.060 style=Reeot_Style_Body

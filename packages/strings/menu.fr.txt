@@ -1,0 +1,293 @@
+# NAME<TAB>text: the French menu strings; a row left out stays English.
+REEOT_VIDEO	Affichage
+REEOT_GRAPHICS	Graphismes
+REEOT_AUDIO_TITLE	SON
+REEOT_VIDEO_TITLE	VIDÉO
+REEOT_GRAPHICS_TITLE	GRAPHISMES
+REEOT_GAME_TITLE	JEU
+REEOT_CONTROLS_TITLE	COMMANDES
+REEOT_MODS	Mods
+REEOT_MODS_TITLE	MODS
+REEOT_MODS_EMPTY	Aucun mod. \MENUOPT2\ ouvre l'explorateur de fichiers : choisissez le mod.toml d'un mod.
+REEOT_MODS_CHOOSING	L'explorateur de fichiers est ouvert...
+REEOT_MODS_IMPORTING	Ajout en cours...
+REEOT_OPT_CONFIGURE_BUTTONS	Configurer les boutons
+REEOT_DESC_CONFIGURE_BUTTONS	Assignez les touches et boutons associés à chaque action. Appuyez sur \MENUSELECT\ pour ouvrir.
+REEOT_BINDS_TITLE	ASSIGNER LES TOUCHES
+REEOT_BINDS_ACTION	Action
+REEOT_BINDS_KEYBOARD	Clavier
+REEOT_BINDS_CONTROLLER	Manette
+REEOT_BIND_JUMP	Saut / Saut toilé
+REEOT_DESC_BIND_JUMP	Appuyez pour sauter, une seconde fois en l'air pour un double saut. Maintenez pour un Saut toilé.
+REEOT_BIND_WEB	Tirs de toile / Interagir
+REEOT_DESC_BIND_WEB	Tire un jet de toile sur ce qui vous fait face. Sert aussi à interagir avec les interrupteurs, portes et objets.
+REEOT_BIND_MELEE	Attaque au corps à corps
+REEOT_DESC_BIND_MELEE	Un coup de poing ou de pied. Enchaînez les coups pour augmenter votre combo.
+REEOT_BIND_RANGED	Attaque à distance / Envoi en l'air
+REEOT_DESC_BIND_RANGED	Appuyez pour une attaque de toile à distance. Maintenez pour envoyer un ennemi en l'air.
+REEOT_BIND_GRAB	Saisir / Frapper
+REEOT_DESC_BIND_GRAB	Saisit un ennemi ou un objet, ou frappe un ennemi à distance.
+REEOT_BIND_THROW	Lancer
+REEOT_DESC_BIND_THROW	Lance l'objet que vous tenez. Maintenir les boutons d'attaque pour effectuer une attaque spéciale.
+REEOT_BIND_WEB_SWING	Propulsion toilée / Balancement
+REEOT_DESC_BIND_WEB_SWING	Appuyez pour vous propulser vers où vous regardez. Maintenez pour vous balancer.
+REEOT_BIND_SPECIAL	Capacité spéciale
+REEOT_DESC_BIND_SPECIAL	L'Hyper-Sens pour Amazing Spider-Man ; le Leurre accéléré pour Spider-Man 2099.
+REEOT_BIND_SPIDER_SENSE	Sens d'araignée
+REEOT_BIND_MOVE_UP	Avancer
+REEOT_BIND_MOVE_DOWN	Reculer
+REEOT_BIND_MOVE_LEFT	Aller à gauche
+REEOT_BIND_MOVE_RIGHT	Aller à droite
+REEOT_BIND_LOOK_UP	Regarder en haut
+REEOT_BIND_LOOK_DOWN	Regarder en bas
+REEOT_BIND_LOOK_LEFT	Regarder à gauche
+REEOT_BIND_LOOK_RIGHT	Regarder à droite
+REEOT_DESC_BIND_SPIDER_SENSE	Le Sens d'araignée pour Amazing Spider-Man et la Vision accélérée pour Spider-Man 2099: met en évidence les objectifs, les ennemis et le chemin à suivre.
+REEOT_BIND_MOVE	Marcher / Courir
+REEOT_DESC_BIND_MOVE	Une direction du stick gauche. Inclinez-le à fond pour courir. Au clavier, utilisez les quatre touches de déplacement.
+REEOT_BIND_WALL	S'accrocher au mur
+REEOT_DESC_BIND_WALL	Cliquez le stick en longeant un mur pour vous y accrocher.
+REEOT_BIND_CAMERA	Caméra
+REEOT_DESC_BIND_CAMERA	Une direction du stick droit. La souris tourne également la caméra, quelles que soient les touches.
+REEOT_BIND_CENTER	Centrer la caméra
+REEOT_DESC_BIND_CENTER	Cliquez le stick pour replacer la caméra derrière Spider-Man.
+REEOT_BIND_TIME_PARADOX	Arrêt du temps
+REEOT_DESC_BIND_TIME_PARADOX	Laissez les deux vides et l'arrêt du temps reste la pression simultanée des deux sticks, comme sur console. Une touche ou un bouton ici le fait à lui seul.
+REEOT_BIND_PAUSE	Menu pause
+REEOT_DESC_BIND_PAUSE	Met le jeu en pause et ouvre le menu.
+REEOT_BIND_UPGRADES	Menu des améliorations
+REEOT_DESC_BIND_UPGRADES	Ouvre la Toile des talents pour dépenser vos points.
+REEOT_BINDS_HINT	Gauche et droite : clavier ou manette.
+REEOT_BINDS_PRESS_KEY	Appuyez sur une touche ou un bouton de la souris. Échap annule, Retour arrière efface.
+REEOT_BINDS_PRESS_PAD	Appuyez sur un bouton ou une gâchette de la manette. Échap pour annuler.
+REEOT_BINDS_FIXED	Celle-ci ne peut pas être modifiée.
+REEOT_BINDS_PAD_DOWN	Croix directionnelle bas
+REEOT_BINDS_PAD_LEFT	Croix directionnelle gauche
+REEOT_BINDS_PAD_RIGHT	Croix directionnelle droite
+REEOT_BINDS_NONE	aucune
+REEOT_BINDS_SHARED	Sert aussi à :
+REEOT_BINDS_FOOTER	\MENUSELECT\ Réassigner    \MENUBACK\ Retour    \MENUOPT2\ Tout par défaut
+REEOT_OPT_FULLSCREEN	Plein écran
+REEOT_OPT_RESOLUTION	Résolution
+REEOT_OPT_SCALE	Échelle de rendu
+REEOT_OPT_ASPECT	Format d'image
+REEOT_OPT_VSYNC	Synchronisation verticale
+REEOT_OPT_BRIGHTNESS	Luminosité
+REEOT_OPT_CONTRAST	Contraste
+REEOT_OPT_SATURATION	Saturation
+REEOT_OPT_GAMMA	Gamma
+REEOT_OPT_PRESET	Préréglage de qualité
+REEOT_OPT_HOST_AA	Anticrénelage du portage
+REEOT_OPT_SHADOW_SIZE	Résolution des ombres
+REEOT_OPT_FOV	Champ de vision
+REEOT_OPT_BLOOM	Bloom
+REEOT_OPT_DOF	Profondeur de champ
+REEOT_OPT_MOTION_BLUR	Flou de mouvement
+REEOT_OPT_FILM_GRAIN	Grain de film
+REEOT_OPT_COLOR_GRADING	Étalonnage des couleurs
+REEOT_VAL_ON	Activé
+REEOT_VAL_OFF	Désactivé
+REEOT_VAL_AUTO	Auto
+REEOT_DESC_BRIGHTNESS	Appuyez sur \MENUSELECT\ pour ouvrir l'écran de luminosité du jeu.
+REEOT_DESC_CONTRAST	Étire ou aplatit l'image autour du gris moyen.
+REEOT_DESC_SATURATION	L'intensité des couleurs : 0 % est en niveaux de gris, 100 % est celle du jeu.
+REEOT_DESC_GAMMA	La courbe entre l'ombre et la lumière.
+REEOT_DESC_FOV	Élargit ou resserre la caméra. 100 % est le réglage du jeu.
+REEOT_DESC_COLOR_GRADING	L'étalonnage des couleurs du jeu. Désactivé montre l'image brute.
+REEOT_OPT_SFX_VOLUME	Volume des effets sonores
+REEOT_OPT_VOICE_VOLUME	Volume des voix
+REEOT_OPT_MUSIC_VOLUME	Volume de la musique
+REEOT_OPT_SUBTITLES	Sous-titres
+REEOT_OPT_VIBRATION	Vibrations
+REEOT_OPT_CAMERA_Y	Caméra axe Y
+REEOT_OPT_CAMERA_X	Caméra axe X
+REEOT_OPT_ACHIEVEMENT_TOASTS	Notifications de succès
+REEOT_OPT_SUITS_REMASTER	Costumes remasterisés
+REEOT_OPT_GLYPHS	Icônes des touches
+REEOT_OPT_MNK	Clavier et souris
+REEOT_OPT_MOUSE_SENSITIVITY	Sensibilité de la souris
+REEOT_OPT_BACKGROUND_INPUT	Manette en arrière-plan
+REEOT_VAL_XBOX	Xbox
+REEOT_VAL_PLAYSTATION	PlayStation
+REEOT_VAL_SWITCH	Switch
+REEOT_VAL_KEYBOARD	Clavier
+REEOT_DESC_SUBTITLES	Affiche les sous-titres
+REEOT_DESC_VIBRATION	Active les vibrations de la manette.
+REEOT_DESC_CAMERA_Y	Inversé baisse la caméra quand le stick va vers le haut.
+REEOT_DESC_CAMERA_X	Inversé tourne la caméra à gauche quand le stick va à droite.
+REEOT_DESC_ACHIEVEMENT_TOASTS	Affiche une notification quand un succès est débloqué. Désactivé le débloque sans notification.
+REEOT_DESC_SUITS_REMASTER	Affiche les textures redessinées du portage sur le costume Amazing, Anti-Venom, 2099 et Monster Ock. Désactivé remet celles de la console.
+REEOT_DESC_GLYPHS	Les boutons montrés à l'écran. Auto suit l'appareil en main : ceux de la manette, ou vos touches au clavier.
+REEOT_DESC_BACKGROUND_INPUT	Continue de lire la manette quand une autre fenêtre passe au premier plan.
+REEOT_OPT_LANGUAGE	Langue
+REEOT_VAL_LANGUAGE_EN	English
+REEOT_VAL_LANGUAGE_FR	Français
+REEOT_VAL_LANGUAGE_IT	Italiano
+REEOT_VAL_LANGUAGE_DE	Deutsch
+REEOT_VAL_LANGUAGE_ES	Español
+REEOT_DESC_LANGUAGE	La langue des textes affichés et, si le jeu en dispose, des voix. Auto suit la langue d'affichage de Windows détectée au démarrage du jeu.
+REEOT_DESC_RESTART	Prend effet après un redémarrage.
+REEOT_RESTART_TITLE	Redémarrer maintenant ?
+REEOT_RESTART_BODY	Certains de ces réglages prennent effet après un redémarrage. Redémarrer le jeu maintenant ?
+REEOT_MODS_ON	Activé
+REEOT_MODS_OFF	Désactivé
+REEOT_MODS_NEXT	Au redémarrage
+REEOT_MODS_FAILED	Erreur
+REEOT_MODS_REMOVED	Supprimé
+REEOT_MODS_ADDED	Ajouté. Il fonctionne après un redémarrage.
+REEOT_MODS_NO_MOD	Ce n'est pas un mod. Choisissez le mod.toml d'un mod, avec ses fichiers à côté.
+REEOT_MODS_EXISTS	Ce mod est déjà là.
+REEOT_MODS_TOO_LARGE	Ce dossier contient plus qu'un mod. Donnez au mod son propre dossier.
+REEOT_MODS_NOT_WRITTEN	Le mod n'a pas pu être copié. Le journal en dit plus.
+REEOT_MODS_LANGUAGE	Fonctionne quand sa langue est choisie dans la page Son.
+REEOT_OPT_ANISOTROPY	Filtrage des textures
+REEOT_VAL_LOW	Bas
+REEOT_VAL_MEDIUM	Moyen
+REEOT_VAL_HIGH	Élevé
+REEOT_VAL_ULTRA	Ultra
+REEOT_DESC_FULLSCREEN	Remplit l'écran. Désactivé affiche le jeu dans une fenêtre.
+REEOT_DESC_RESOLUTION	Le nombre de lignes de l'image. Auto en prend autant que la fenêtre. Les préréglages n'y touchent jamais.
+REEOT_DESC_SCALE	Dessine la scène avec plus ou moins de lignes que la résolution. Au-dessus de 100 %, elle est plus lisse et bien plus lente ; en dessous, plus rapide et plus douce. Les préréglages n'y touchent jamais.
+REEOT_DESC_ASPECT	La forme de l'image. Plus large en montre plus sur les côtés. Auto suit la fenêtre.
+REEOT_DESC_VSYNC	Attend l'écran pour que l'image ne se déchire pas. Auto attend, sauf si la fréquence dépasse celle de l'écran.
+REEOT_DESC_PRESET	L'aspect de toute cette page. Original est celui de la console. Changez une option et il devient Personnalisé, qui reste dans la liste.
+REEOT_DESC_HOST_AA	Lisse au fil du temps, avec les images précédentes. Calme les scintillements. GRTI est le nôtre et le plus léger. FSR est d'AMD, DLAA de NVIDIA pour GeForce RTX. Ils coûtent plus et exigent les fichiers de leur fabricant. Sans eux, GRTI les remplace.
+REEOT_DESC_ANISOTROPY	Garde les sols et les murs nets sous un angle plat.
+REEOT_DESC_SHADOW_SIZE	La taille de chaque carte d'ombre. Plus grande, elle est plus nette et prend plus de mémoire vidéo.
+REEOT_DESC_BLOOM	La lueur autour de ce qui brille.
+REEOT_DESC_DOF	Rend flou ce qui est loin du point que vise la caméra.
+REEOT_DESC_MOTION_BLUR	Rend flous les mouvements rapides.
+REEOT_DESC_FILM_GRAIN	Le grain fin de la version console sur toute l'image.
+REEOT_VAL_STEAM	Steam
+REEOT_DESC_MNK	Joue au clavier et à la souris. Une manette fonctionne toujours en même temps.
+REEOT_DESC_MOUSE_SENSITIVITY	De combien la caméra tourne quand la souris bouge.
+REEOT_VAL_DISPLAY	Écran
+REEOT_UPDATE_TITLE	Mise à jour disponible
+REEOT_UPDATE_BODY	Une nouvelle version du jeu est prête. La télécharger et l'installer maintenant ?
+REEOT_CONTENT_TITLE	Nouveau contenu
+REEOT_CONTENT_BODY	Du nouveau contenu est prêt. L'installer maintenant ?
+REEOT_READY_TITLE	Mise à jour installée
+REEOT_READY_BODY	Redémarrer le jeu maintenant pour terminer ?
+REEOT_OPT_EXCLUSIVE	Mode exclusif
+REEOT_DESC_EXCLUSIVE	Donne l'écran au jeu seul. Désactivé permet de changer de fenêtre plus vite.
+REEOT_OPT_FRAME_RATE	Images par seconde
+REEOT_DESC_FRAME_RATE	Les images par seconde. 30 est celle de la console. Au-delà de 60, le jeu dessine ce qui se trouve entre ses pas. Écran suit le vôtre.
+REEOT_OPT_CUTSCENE_BARS	Bandes des cinématiques
+REEOT_DESC_CUTSCENE_BARS	Garde les cinématiques en 16:9, leur format d'origine. Désactivé les montre dans toute l'image.
+REEOT_OPT_SHOW_FPS	Compteur d'images
+REEOT_DESC_SHOW_FPS	Affiche les images par seconde dans un coin.
+REEOT_OPT_GUEST_AA	Anticrénelage du jeu
+REEOT_DESC_GUEST_AA	Lisse les marches des bords dans chaque image finie. Fonctionne seul ou avec l'autre anticrénelage.
+REEOT_OPT_SHADOW_DISTANCE	Distance des ombres
+REEOT_DESC_SHADOW_DISTANCE	Jusqu'où les ombres sont dessinées, en multiple de la console.
+REEOT_OPT_SMOOTH_SHADOWS	Ombres douces
+REEOT_DESC_SMOOTH_SHADOWS	Adoucit le bord des ombres. Activé les élargit avec la distance de ce qui les projette. Étroit les garde toutes pareilles.
+REEOT_OPT_MODEL_SHADOWS	Ombres des personnages
+REEOT_DESC_MODEL_SHADOWS	Des ombres pleines pour les personnages, même sous des lampes qui n'en font pas sur console.
+REEOT_OPT_LAMP_SHADOWS	Ombres des lampes
+REEOT_DESC_LAMP_SHADOWS	Les ombres des murs et des objets sous des lampes qui les traversent sur console.
+REEOT_OPT_CONTACT_SHADOWS	Ombres de contact
+REEOT_DESC_CONTACT_SHADOWS	De courtes ombres là où les choses se touchent, sous des lumières qui n'en font pas sur console.
+REEOT_OPT_AMBIENT_OCCLUSION	Occlusion ambiante
+REEOT_DESC_AMBIENT_OCCLUSION	Assombrit les coins et le sol sous les objets. Les reflets et la lumière indirecte en ont besoin.
+REEOT_OPT_REFLECTIONS	Reflets
+REEOT_DESC_REFLECTIONS	Le verre, le métal et les sols polis reflètent ce qui est à l'image. Demande l'occlusion ambiante.
+REEOT_OPT_BOUNCED_LIGHT	Lumière indirecte
+REEOT_DESC_BOUNCED_LIGHT	Les murs, sols et personnages éclairés renvoient leur lumière autour d'eux. Demande l'occlusion ambiante.
+REEOT_OPT_FILL_LIGHT	Lumière d'appoint
+REEOT_DESC_FILL_LIGHT	Une lumière douce autour des lampes, pour que les endroits sombres ne soient pas noirs. La console n'en a pas.
+REEOT_OPT_LIGHT_BEAMS	Rayons de lumière
+REEOT_DESC_LIGHT_BEAMS	Montre dans l'air la lumière des lampes et des fenêtres.
+REEOT_OPT_MUTE_UNFOCUSED	Muet en arrière-plan
+REEOT_DESC_MUTE_UNFOCUSED	Coupe le son quand une autre fenêtre est devant.
+REEOT_DESC_SFX_VOLUME	Le volume des coups, des pas et des machines.
+REEOT_DESC_VOICE_VOLUME	Le volume des personnages qui parlent.
+REEOT_DESC_MUSIC_VOLUME	Le volume de la musique.
+REEOT_OPT_DEBUG_MODE	Mode débogage
+REEOT_DESC_DEBUG_MODE	Pour les tests. Le menu principal ouvre alors la liste de tous les niveaux des développeurs au lieu des chapitres.
+REEOT_OPT_DEAD_ZONE	Zone morte des sticks
+REEOT_DESC_DEAD_ZONE	De combien un stick doit bouger avant que le jeu le voie. Augmentez-la si la caméra bouge seule. La console a 30 %.
+REEOT_OPT_MOUSE_CAMERA	Souris directe
+REEOT_DESC_MOUSE_CAMERA	La souris tourne directement la caméra. Désactivé la fait bouger comme le stick droit.
+REEOT_VAL_TRUE	Oui
+REEOT_VAL_FALSE	Non
+REEOT_VAL_CUSTOM	Personnalisé
+REEOT_VAL_VERY_LOW	Très bas
+REEOT_VAL_ORIGINAL	Original
+REEOT_VAL_PRISTINE	Parfait
+REEOT_VAL_NARROW	Étroit
+REEOT_VAL_UNLIMITED	Illimité
+REEOT_VAL_ANISOTROPY_1	Non
+REEOT_VAL_CAMERA_Y_FALSE	Normal
+REEOT_VAL_CAMERA_Y_TRUE	Inversé
+REEOT_VAL_CAMERA_X_FALSE	Normal
+REEOT_VAL_CAMERA_X_TRUE	Inversé
+REEOT_VAL_BILINEAR	Bilinéaire
+REEOT_VAL_BICUBIC	Bicubique
+REEOT_VAL_LANCZOS	Lanczos
+REEOT_OPT_SWAP_STICKS	Échanger les sticks
+REEOT_DESC_SWAP_STICKS	Le stick gauche tourne la caméra et le droit fait marcher.
+REEOT_OPT_SETUP	Installation
+REEOT_DESC_SETUP	Ouvre l'installateur pour réparer le jeu ou ajouter du contenu. Appuyez sur \MENUSELECT\ pour l'ouvrir.
+REEOT_SETUP_VERSION	Version
+REEOT_SETUP_TITLE	Ouvrir l'installateur ?
+REEOT_SETUP_BODY	Le jeu se ferme et l'installateur s'ouvre. La progression depuis la dernière sauvegarde est perdue. Continuer ?
+REEOT_OPT_SKIP_INTRO	Passer les logos
+REEOT_DESC_SKIP_INTRO	Démarre sans les vidéos des logos Activision, Marvel et Beenox.
+REEOT_OPT_DISCORD	Afficher dans Discord
+REEOT_DESC_DISCORD	Montre à vos amis dans Discord quel héros vous jouez et où vous êtes. Discord doit être ouvert sur ce PC.
+REEOT_OPT_UPDATE_CHECK	Chercher les mises à jour
+REEOT_DESC_UPDATE_CHECK	Cherche une nouvelle version au démarrage. Rien n'est téléchargé sans votre accord.
+REEOT_UPDATE_LOADING	Téléchargement de la mise à jour...
+REEOT_UPDATE_DONE	Mise à jour prête, active au prochain démarrage.
+REEOT_UPDATE_FAILED	La mise à jour n'a pas pu être téléchargée.
+REEOT_MODS_FOOTER	\MENUSELECT\ Réglages    \MENUOPT1\ Supprimer    \MENUOPT2\ Ajouter    \MENUBACK\ Retour
+REEOT_MODS_REMOVE_TITLE	Supprimer ce mod ?
+REEOT_MODS_REMOVE_BODY	Il est désactivé maintenant, et son dossier est supprimé au prochain démarrage du jeu.
+REEOT_MODS_TYPE	\MENUSELECT\ Écrire    \MENUBACK\ Annuler    \MENUOPT2\ Par défaut    \MENUOPT1\ Supprimer
+REEOT_OPT_MOD_ENABLED	Activé
+REEOT_DESC_MOD_ENABLED	Active ou désactive tout le mod. Tout ce qu'il change part avec lui, et ses réglages restent.
+REEOT_OPT_MOD_PLACE	Priorité
+REEOT_DESC_MOD_PLACE	Quand deux mods changent la même chose, celui qui a le plus petit numéro l'emporte. Le numéro 1 a le dernier mot.
+REEOT_KIND_SUIT	Costume
+REEOT_KIND_TEXTURES	Textures
+REEOT_KIND_ANIMATION	Animation
+REEOT_KIND_GAMEPLAY	Jouabilité
+REEOT_KIND_BALANCE	Équilibrage
+REEOT_KIND_LEVEL	Niveau
+REEOT_KIND_EFFECTS	Effets
+REEOT_KIND_LANGUAGE	Langue
+REEOT_KIND_SOUND	Son
+REEOT_KIND_OTHER	Autre
+REEOT_MODS_KEEP	\MENUSELECT\ OK    \MENUBACK\ Annuler    \MENUOPT2\ Par défaut    \MENUOPT1\ Supprimer
+REEOT_MODS_PICK	\MENUSELECT\ Choisir    \MENUBACK\ Annuler    \MENUOPT2\ Par défaut    \MENUOPT1\ Supprimer
+REEOT_MODS_WHEEL	\MENUSELECT\ OK    \MENUBACK\ Annuler    \MENUOPT2\ Par défaut
+REEOT_MODS_NEEDS	Nécessite
+REEOT_BONUS_GALLERY	GALERIE BONUS
+REEOT_PACKS_TITLE	Costumes et lettres nettes
+REEOT_PACKS_BODY	Les costumes redessinés et les lettres nettes ne sont pas installés. Les télécharger maintenant sur Internet ? Environ 50 Mo.
+REEOT_OPT_PACKS	Télécharger les costumes
+REEOT_DESC_PACKS	Télécharge les costumes redessinés et les lettres nettes sur Internet, environ 50 Mo. Appuyez sur \MENUSELECT\ pour commencer.
+REEOT_PACKS_LOADING	Téléchargement des costumes...
+REEOT_PACKS_DONE	Costumes et lettres installés.
+REEOT_PACKS_FAILED	Échec, voir Options > Jeu.
+REEOT_OUR_MODS_TITLE	Installer les mods standard ?
+REEOT_OUR_MODS_BODY	Web Hang permet de se suspendre à une toile, Cheats a un réglage pour chaque triche, Camera permet de regarder autour pendant la pause, et Beyond ajoute deux costumes de bande dessinée. Télécharger maintenant sur Internet ceux qui manquent ?
+REEOT_OUR_MODS_LOADING	Téléchargement des mods...
+REEOT_OUR_MODS_DONE	Ajoutés. Ils fonctionnent après un redémarrage.
+REEOT_OUR_MODS_FAILED	Les mods n'ont pas pu être téléchargés.
+REEOT_NEW_MODS_TITLE	Nouvelles versions des mods
+REEOT_NEW_MODS_BODY	De nouvelles versions de vos mods sont prêtes. Les installer maintenant ?
+REEOT_NEW_MODS_DONE	Prêt. Les nouvelles versions fonctionnent après un redémarrage.
+REEOT_CAMERA	CAMÉRA
+REEOT_PLAYERS_TITLE	MANETTES
+REEOT_OPT_PLAYERS	Manettes
+REEOT_DESC_PLAYERS	Quel joueur a quelle manette.
+REEOT_OPT_PLAYER1	Joueur 1
+REEOT_DESC_PLAYER1	A les menus, l'affichage et toute l'histoire, et le clavier s'il n'est pas au joueur 2. Le jeu ignore une manette que personne n'a.
+REEOT_OPT_PLAYER2	Joueur 2
+REEOT_DESC_PLAYER2	Ne joue que dans les arènes à deux. Ailleurs, le jeu ignore cet appareil.
+REEOT_VAL_ANY	Tous
+REEOT_PLAYERS_PAD	Manette %k %n
+REEOT_PLAYERS_PRESS	Appuyez sur une touche d'une manette pour la reconnaître.
+REEOT_PLAYERS_MISSING	Cette arène se joue à deux. Branchez une autre manette, ou choisissez un appareil pour le joueur 2.

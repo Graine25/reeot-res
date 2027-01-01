@@ -1,0 +1,6 @@
+/build*/
+/out/
+/game/
+# Most of them have parts of the game.
+*.pkz
+*.pak

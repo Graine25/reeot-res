@@ -1,0 +1,24 @@
+# NAME<TAB>text: the German texts of the start screen and the pause menu.
+REEOT_EXIT_GAME	Spiel beenden
+REEOT_EXIT_TITLE	Spiel beenden?
+REEOT_EXIT_BODY	Zum Desktop zurückkehren?
+REEOT_EXIT_TO_MENU	Zum Menü
+REEOT_EXIT_TICKER	Zum Desktop zurückkehren.
+REEOT_LEAVE_TITLE	Spiel beenden?
+REEOT_LEAVE_BODY	Du kehrst zum Desktop zurück.
+REEOT_YES	Ja
+REEOT_NO	Nein
+REEOT_PROMPT_EXIT_GAME	Spiel beenden \MENUBACK\
+REEOT_SD_CODE_ACCEPTED	Du hast die Anzüge aus Shattered Dimensions freigeschaltet! Du findest sie in der Bonus-Galerie.
+REEOT_ACHIEVEMENTS	ERFOLGE
+REEOT_GROUP_STORY	GESCHICHTE
+REEOT_GROUP_COMBAT	KAMPF
+REEOT_GROUP_COLLECTION	SAMMLUNG
+REEOT_SUITS_2099	ANZÜGE VON 2099
+REEOT_SUITS_AMAZING	ANZÜGE VON AMAZING
+REEOT_SUIT_STATE	Zustand:
+REEOT_SUIT_STATE_STORY	Dynamisch (Story)
+REEOT_SUIT_STATE_0	Unversehrt
+REEOT_SUIT_STATE_1	Beschädigt
+REEOT_SUIT_STATE_2	Zerrissen
+REEOT_SUIT_STATE_3	Zerfetzt

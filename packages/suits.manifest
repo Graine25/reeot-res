@@ -1,0 +1,18 @@
+# The redrawn suits, with the names of the originals that they replace. The shine of the Amazing suit is learned from the original maps, and its ear comes from there.
+package 0x7E9 ReeotSuits
+languages 1 2 5 3 4
+shine BaseGameplay.pkz SMA_SMAmazingState00 SMA_SMAmazingState03 SMA_SMAmazingState05 SMA_SMAmazingState07
+suit SMA_SMAmazingState00 BaseGameplay.pkz SMA_SMAmazingState00 ../suits/amazing/source/SMA_State00_Diffuse.png ../suits/amazing/source/SMA_State00_Normal.png mips=10
+suit SMA_SMAmazingState03 BaseGameplay.pkz SMA_SMAmazingState03 ../suits/amazing/source/SMA_State03_Diffuse.png ../suits/amazing/source/SMA_State03_Normal.png mips=10
+suit SMA_SMAmazingState05 BaseGameplay.pkz SMA_SMAmazingState05 ../suits/amazing/source/SMA_State05_Diffuse.png ../suits/amazing/source/SMA_State05_Normal.png mips=10
+suit SMA_SMAmazingState07 BaseGameplay.pkz SMA_SMAmazingState07 ../suits/amazing/source/SMA_State07_Diffuse.png ../suits/amazing/source/SMA_State07_Normal.png mips=10
+texture SMA_AntiVenom_D png ../suits/antivenom/source/AntiVenom_Diffuse.png dxt1 mips=10
+texture SMA_AntiVenom_N png ../suits/antivenom/source/AntiVenom_Normal.png normal mips=10
+texture SMA_MassiveAntiVenom_D png ../suits/antivenom/source/AntiVenomMassive_Diffuse.png dxt1 mips=10
+texture SMA_MassiveAntiVenom_N png ../suits/antivenom/source/AntiVenomMassive_Normal.png normal bump=0.4 mips=10
+texture SM99_Spiderman_D png ../suits/2099/source/SM2099Body_Diffuse.png dxt1 mips=10
+texture SM99_Spiderman_N png ../suits/2099/source/SM2099Body_Normal.png normal mips=10
+texture SM99_Spiderman_S dimred BaseGameplay.pkz SM99_Spiderman_S[Hi] ../suits/2099/source/SM2099Body_Diffuse.png gain=0.5 dxt1 linear mips=8
+texture SMA_MonsterOck_D png ../suits/monster_ock/source/MonsterOck_Diffuse.png dxt1 mips=10
+texture SMA_MonsterOck_N png ../suits/monster_ock/source/MonsterOck_Normal.png normal bump=0.4 mips=10
+compress true

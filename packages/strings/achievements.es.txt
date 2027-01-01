@@ -1,0 +1,7 @@
+# NAME<TAB>text: the Spanish texts of the achievement notice.
+REEOT_ACH_SECRET_NAME	Desconocido
+REEOT_ACH_SECRET_DESC	Este permanece oculto hasta que lo consigas.
+REEOT_ACH_TOAST_TITLE	LOGRO DESBLOQUEADO
+REEOT_ACH_UNLOCKED	Desbloqueado
+REEOT_ACH_LOCKED	Bloqueado
+REEOT_ACH_MONTHS	ene feb mar abr may jun jul ago sep oct nov dic

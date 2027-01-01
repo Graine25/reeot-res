@@ -1,0 +1,7 @@
+# NAME<TAB>text: the French texts of the achievement notice.
+REEOT_ACH_SECRET_NAME	Inconnu
+REEOT_ACH_SECRET_DESC	Celui-ci reste caché jusqu'à ce que vous l'obteniez.
+REEOT_ACH_TOAST_TITLE	SUCCÈS DÉVERROUILLÉ
+REEOT_ACH_UNLOCKED	Déverrouillé
+REEOT_ACH_LOCKED	Verrouillé
+REEOT_ACH_MONTHS	janv. févr. mars avr. mai juin juil. août sept. oct. nov. déc.

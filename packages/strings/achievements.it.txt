@@ -1,0 +1,7 @@
+# NAME<TAB>text: the Italian texts of the achievement notice.
+REEOT_ACH_SECRET_NAME	Sconosciuto
+REEOT_ACH_SECRET_DESC	Questo resta nascosto finché non lo ottieni.
+REEOT_ACH_TOAST_TITLE	OBIETTIVO SBLOCCATO
+REEOT_ACH_UNLOCKED	Sbloccato
+REEOT_ACH_LOCKED	Bloccato
+REEOT_ACH_MONTHS	gen feb mar apr mag giu lug ago set ott nov dic

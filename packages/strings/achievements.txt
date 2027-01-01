@@ -1,0 +1,7 @@
+# NAME<TAB>text: the achievement strings the port adds to the ones from Default.xex.
+REEOT_ACH_SECRET_NAME	Unknown
+REEOT_ACH_SECRET_DESC	This one stays hidden until you earn it.
+REEOT_ACH_TOAST_TITLE	ACHIEVEMENT UNLOCKED
+REEOT_ACH_UNLOCKED	Unlocked
+REEOT_ACH_LOCKED	Locked
+REEOT_ACH_MONTHS	Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec
